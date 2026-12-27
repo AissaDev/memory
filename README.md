@@ -66,3 +66,9 @@ This section has moved here: https://facebook.github.io/create-react-app/docs/de
 ### `npm run build` fails to minify
 
 This section has moved here: https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify
+
+## Project discovery
+
+This repository contains a React frontend project bootstrapped with Create React App. It uses React 16 and the standard react-scripts development, test and production build commands. The project is a small React learning or starter application; its current README documents the local development workflow. It is not presented as a production-ready product or memory-management service.
+
+<!-- search-discovery-summary -->
